@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Art generator cache
+__pycache__/
+
+# Exported builds (published as GitHub Release assets)
+build/

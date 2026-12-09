@@ -1,0 +1,73 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="A Knight's Road"
+config/description="A side-scrolling action RPG: a knight, a road east, and a kingdom that has been kept in one year for thirty."
+config/version="1.0"
+run/main_scene="res://src/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/bg_color=Color(0.031, 0.133, 0.188, 1)
+boot_splash/show_image=false
+config/icon="res://icon.png"
+
+[autoload]
+
+InputSetup="*res://src/core/input_setup.gd"
+Settings="*res://src/core/settings.gd"
+Events="*res://src/core/events.gd"
+DB="*res://src/core/db.gd"
+Game="*res://src/core/game.gd"
+Clock="*res://src/core/clock.gd"
+Inv="*res://src/core/inv.gd"
+Gear="*res://src/core/gear.gd"
+Quests="*res://src/core/quests.gd"
+Dialogue="*res://src/core/dialogue.gd"
+Audio="*res://src/core/audio.gd"
+Debug="*res://src/core/debug.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/mode=2
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
+
+[gui]
+
+theme/custom_font="res://assets/fonts/pixel.fnt"
+theme/default_font_size=11
+
+[layer_names]
+
+2d_physics/layer_1="world"
+2d_physics/layer_2="player"
+2d_physics/layer_3="enemies"
+2d_physics/layer_4="player_hurtbox"
+2d_physics/layer_5="enemy_hurtbox"
+2d_physics/layer_6="interactable"
+2d_physics/layer_7="pickup"
+2d_physics/layer_8="platforms"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+2d/snap/snap_2d_transforms_to_pixel=true

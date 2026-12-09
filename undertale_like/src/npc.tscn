@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/npc.gd" id="1_npc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_body"]
+size = Vector2(12, 8)
+
+[node name="Npc" type="StaticBody2D" groups=["interactable"]]
+script = ExtResource("1_npc")
+lines = PackedStringArray("Hello. I am a ghost made of exactly two colors.", "It is hard to be scary without any grey.", "Press Z again and I will say all of this once more.")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 4)
+shape = SubResource("RectangleShape2D_body")
